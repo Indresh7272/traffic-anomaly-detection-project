@@ -97,6 +97,10 @@ npm run dev
 
 These contact sheets show frames from the sample traffic videos used for the example events.
 
+### Annotated unsafe lane-change detection
+
+![Annotated traffic frame with vehicle tracks and an unsafe lane-change anomaly highlight](results/images/lane-change-detection-result.png)
+
 ### Unsafe lane change
 
 ![Keyframes from the unsafe lane-change video](results/images/lane-change-keyframes.jpg)
