@@ -7,6 +7,7 @@ CPU-compatible M.Tech research prototype for detecting known traffic anomalies a
 Run these commands from the project root:
 
 ```powershell
+cd "c:\Users\XXXXXX\.copilot\chats\b06b87e3-341a-4fd8-9120-e10749d64b4a"
 py -3.13 -m venv .venv
 .\\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
