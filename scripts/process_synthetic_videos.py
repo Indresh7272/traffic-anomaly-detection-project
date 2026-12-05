@@ -14,9 +14,9 @@ from backend.services.video_processor import VideoProcessor
 
 def main() -> int:
     source_paths = [
-        Path(r"C:\Users\INDRESH\Downloads\Car_changes_lanes_in_traffic_6964314e.mp4"),
-        Path(r"C:\Users\INDRESH\Downloads\Motorcycles_colliding_on_urban_road_5ee4fc83.mp4"),
-        Path(r"C:\Users\INDRESH\Downloads\Truck_dropping_packages_on_road_a309ca46.mp4"),
+        Path.home() / "Downloads" / "Car_changes_lanes_in_traffic_6964314e.mp4",
+        Path.home() / "Downloads" / "Motorcycles_colliding_on_urban_road_5ee4fc83.mp4",
+        Path.home() / "Downloads" / "Truck_dropping_packages_on_road_a309ca46.mp4",
     ]
 
     database = ResearchDatabase(PROJECT_ROOT / "data" / "traffic_anomalies.db")
