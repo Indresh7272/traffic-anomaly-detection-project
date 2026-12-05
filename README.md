@@ -92,3 +92,19 @@ cd frontend
 npm install
 npm run dev
 ```
+
+## Example video keyframes
+
+These contact sheets show frames from the sample traffic videos used for the example events.
+
+### Unsafe lane change
+
+![Keyframes from the unsafe lane-change video](results/images/lane-change-keyframes.jpg)
+
+### Motorcycle collision
+
+![Keyframes from the motorcycle-collision video](results/images/motorcycle-collision-keyframes.jpg)
+
+### Cargo falling onto the road
+
+![Keyframes from the cargo-falling video](results/images/cargo-falling-keyframes.jpg)
