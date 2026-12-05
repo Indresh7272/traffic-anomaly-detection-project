@@ -1,0 +1,144 @@
+:root {
+  font-family: Inter, Segoe UI, sans-serif;
+  color: #dce7f5;
+  background: #09111f;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; min-width: 320px; }
+
+main {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+h1, h2, p { margin-top: 0; }
+h1 { margin-bottom: 0; }
+h2 { font-size: 1.1rem; }
+
+.eyebrow {
+  color: #69aaff;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  margin-bottom: 6px;
+}
+
+.status {
+  border: 1px solid #29445f;
+  border-radius: 999px;
+  padding: 8px 12px;
+  color: #9bb7d4;
+}
+
+.upload-panel, .card {
+  background: #111e2f;
+  border: 1px solid #21344b;
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 18px;
+}
+
+form {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+input, button {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  background: #3979c6;
+  color: white;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(240px, 1fr);
+  gap: 18px;
+}
+
+video { width: 100%; max-height: 480px; background: #05080d; }
+
+.playback-error {
+  color: #ff9aa4;
+  margin: 10px 0 0;
+}
+
+.video-download {
+  display: inline-block;
+  margin-top: 12px;
+  color: #91c4ff;
+}
+
+dl { margin: 0; }
+dl div {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #21344b;
+  padding: 9px 0;
+}
+dt { color: #98abc1; }
+dd { margin: 0; font-weight: 700; }
+
+.empty { color: #91a2b7; }
+.incident-list { display: grid; gap: 10px; }
+.incident-list article {
+  border-left: 3px solid #8090a4;
+  background: #0c1726;
+  padding: 12px;
+}
+.incident-list article.known_anomaly { border-left-color: #e8a84c; }
+.incident-list article.unknown_anomaly { border-left-color: #d65f67; }
+.incident-list article.known_anomaly,
+.incident-list article.unknown_anomaly {
+  border: 1px solid #a83d47;
+  border-left: 5px solid #ff394a;
+  background: #2a1118;
+  color: #fff;
+}
+.incident-list small {
+  color: #ffb8bf;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  text-align: left;
+  border-bottom: 1px solid #21344b;
+  padding: 10px 8px;
+}
+th { color: #98abc1; }
+
+.video-row {
+  cursor: pointer;
+}
+
+.video-row:hover,
+.video-row:focus {
+  background: #16283d;
+  outline: none;
+}
+
+@media (max-width: 760px) {
+  header { align-items: flex-start; gap: 12px; }
+  form, header { flex-direction: column; }
+  .grid { grid-template-columns: 1fr; }
+}
